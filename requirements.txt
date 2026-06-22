@@ -1,0 +1,7 @@
+rapidfuzz
+sentence-transformers
+PyPDF2
+torch
+transformers
+scikit-learn
+numpy
